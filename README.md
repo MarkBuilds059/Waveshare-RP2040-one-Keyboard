@@ -138,15 +138,15 @@ the configuration file is ready.
 
 The `payload.txt` file stores the text instructions
 used by compatible versions of the keyboard interpreter.
-
+(For Rubber Ducky Scripts)
 1. Open Notepad or another plain-text editor.
 2. Create a new text file.
-3. Click File → Save As.
 4. Set the filename to `payload.txt`.
 5. Set Save as type to All Files.
 6. Select UTF-8 encoding.
 7. Save the file to the root of the CIRCUITPY drive.
 8. Ensure the filename is not `payload.txt.txt`.
+9. Paste Rubber Ducky Script into pyload.txt
 
 ### Basic Text Test
 
