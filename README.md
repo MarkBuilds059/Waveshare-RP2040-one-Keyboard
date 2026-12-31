@@ -158,8 +158,9 @@ REM Basic keyboard test
 DELAY 1000
 GUI r 
 STRING notepad
+DELAY 500
 ENTER
-DELAY 5000
+DELAY 2000
 STRING Hello from my RP2040-One!
 ENTER
 ```
