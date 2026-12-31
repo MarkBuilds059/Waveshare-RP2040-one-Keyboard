@@ -10,7 +10,7 @@ RP2040-One and CircuitPython.
 ---
 
 ## Hardware preview
-<img width="300" height="2516" alt="unnamed2" src="https://github.com/user-attachments/assets/5b228480-9c4f-46fe-bdc1-ae6bb6a7f67f" />
+<img width="300" alt="unnamed2" src="https://github.com/user-attachments/assets/5b228480-9c4f-46fe-bdc1-ae6bb6a7f67f" />
 
 
 ## Hardware
