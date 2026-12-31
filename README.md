@@ -155,6 +155,9 @@ example types a harmless message into an open text editor.
 
 ```text
 REM Basic keyboard test
+GUI r 
+STRING notepad
+ENTER
 DELAY 5000
 STRING Hello from my RP2040-One!
 ENTER
@@ -168,6 +171,7 @@ ENTER
 | DELAY | Waits a specified number of milliseconds |
 | STRING | Types the specified text |
 | ENTER | Presses the Enter key |
+|GUI r | Open Run Dialouge |
 
 Supported commands depend on the interpreter implemented
 in `code.py`.
