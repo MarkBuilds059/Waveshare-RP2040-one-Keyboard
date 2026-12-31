@@ -155,6 +155,7 @@ example types a harmless message into an open text editor.
 
 ```text
 REM Basic keyboard test
+DELAY 1000
 GUI r 
 STRING notepad
 ENTER
